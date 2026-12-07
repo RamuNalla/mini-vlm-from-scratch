@@ -230,6 +230,10 @@ resampler result says more about my training budget than about resamplers. The n
 runs on one machine; the checkpoints are not committed (`*.pt` is ignored), so reproducing them means running the
 training commands above.
 
+## License
+
+MIT, see [LICENSE](LICENSE). The CLIP and Qwen weights and the COCO and VQAv2 data keep their own licenses.
+
 ## Acknowledgements
 
 CLIP ViT-B/16 from OpenAI, Qwen2.5-0.5B-Instruct from the Qwen team, the COCO and VQAv2 datasets, the LLaVA papers
